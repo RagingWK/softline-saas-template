@@ -32,6 +32,9 @@ npm run check
 node --env-file=.env.local scripts/verify-softline-contract.mjs
 ```
 
+O verificador exige que o health negue acesso sem segredo e confirme o slug,
+o contrato v2 e os quatro endpoints canonicos quando autenticado.
+
 ## Projeto existente
 
 Na raiz do SaaS Next.js:
@@ -77,3 +80,11 @@ liquida recursos medidos pela Central.
 Leia [AGENTS.md](AGENTS.md) e os runbooks em `docs/` antes de editar o contrato.
 As regras de atualizacao estao em
 [docs/VERSIONAMENTO.md](docs/VERSIONAMENTO.md).
+
+## Governanca
+
+O repositorio permanece publico para permitir instalacao por tag sem distribuir
+credenciais de GitHub entre os times. Ele nao contem segredos nem codigo de
+negocio dos produtos. Alteracoes entram por pull request, passam pelo CI e pela
+revisao do proprietario definida em `CODEOWNERS`. Consulte
+[SECURITY.md](SECURITY.md) antes de relatar uma vulnerabilidade.

@@ -1,0 +1,11 @@
+:root {
+  color-scheme: light;
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+* { box-sizing: border-box; }
+body { margin: 0; background: #f5f8f7; color: #15322f; }
+main { display: grid; min-height: 100vh; place-items: center; padding: 2rem; }
+section { max-width: 42rem; }
+h1 { font-size: clamp(2rem, 5vw, 4rem); margin: 0 0 1rem; }
+p { color: #526b67; line-height: 1.7; }

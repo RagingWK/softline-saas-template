@@ -1,0 +1,7 @@
+{
+  "contractVersion": 2,
+  "productName": "Softline Produto",
+  "productSlug": "produto-core",
+  "appUrl": "http://localhost:3000",
+  "centralAppUrl": "https://softlinesistemas.online"
+}

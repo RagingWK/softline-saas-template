@@ -1,0 +1,39 @@
+{
+  "name": "@softline/saas-template",
+  "version": "2.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Template oficial de integracao dos produtos SaaS com a Central Softline Sistemas.",
+  "bin": {
+    "softline-saas": "./scripts/cli.mjs"
+  },
+  "scripts": {
+    "dev": "next dev",
+    "build": "next build",
+    "lint": "eslint .",
+    "typecheck": "tsc --noEmit",
+    "test": "vitest run",
+    "check": "npm run lint && npm run typecheck && npm test && npm run build",
+    "softline:configure": "node scripts/cli.mjs configure --target .",
+    "softline:doctor": "node scripts/cli.mjs doctor --target .",
+    "softline:verify": "node scripts/verify-softline-contract.mjs"
+  },
+  "dependencies": {
+    "next": "^16.3.0",
+    "react": "^19.2.4",
+    "react-dom": "^19.2.4",
+    "server-only": "^0.0.1"
+  },
+  "devDependencies": {
+    "@types/node": "^20.19.43",
+    "@types/react": "^19.2.18",
+    "@types/react-dom": "^19.2.4",
+    "eslint": "^9.39.5",
+    "eslint-config-next": "^16.3.0",
+    "typescript": "^5.9.3",
+    "vitest": "^4.1.10"
+  },
+  "engines": {
+    "node": ">=22 <25"
+  }
+}

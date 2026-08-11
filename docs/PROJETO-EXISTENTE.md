@@ -12,7 +12,7 @@ Antes de instalar:
 - defina como migrar sem duplicar tenants.
 
 ```bash
-npx --yes github:RagingWK/softline-saas-template#v2.0.0 install --target . --slug crm-core --name "Softline CRM" --app-url https://crm.softlinesistemas.online
+npx --yes github:RagingWK/softline-saas-template#v2.0.1 install --target . --slug crm-core --name "Softline CRM" --app-url https://crm.softlinesistemas.online
 ```
 
 Execute sem `--force`. Se houver colisao, compare os arquivos antigos com o

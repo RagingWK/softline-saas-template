@@ -35,7 +35,7 @@ describe("instalador do template", () => {
   it("exibe ajuda pelo executavel empacotado", async () => {
     const result = await execute(process.execPath, ["scripts/cli.mjs", "help"], { cwd: process.cwd() });
     expect(result.stdout).toContain("Softline SaaS Template v2");
-    expect(result.stdout).toContain("#v2.0.0");
+    expect(result.stdout).toContain("#v2.0.1");
   });
 
   it("instala contrato, configuracao e scripts sem segredo", async () => {

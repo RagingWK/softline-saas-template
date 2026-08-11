@@ -40,7 +40,7 @@ o contrato v2 e os quatro endpoints canonicos quando autenticado.
 Na raiz do SaaS Next.js:
 
 ```bash
-npx --yes github:RagingWK/softline-saas-template#v2.0.0 install --target . --slug crm-core --name "Softline CRM" --app-url https://crm.softlinesistemas.online
+npx --yes github:RagingWK/softline-saas-template#v2.0.1 install --target . --slug crm-core --name "Softline CRM" --app-url https://crm.softlinesistemas.online
 ```
 
 O instalador verifica todas as colisoes antes de escrever. Ele nao sobrescreve

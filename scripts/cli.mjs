@@ -136,7 +136,7 @@ async function install(target, options) {
 }
 
 function help() {
-  return `Softline SaaS Template v2\n\nNovo projeto:\n  npm run softline:configure -- --slug produto-core --name "Softline Produto" --app-url https://produto.softlinesistemas.online\n\nProjeto existente:\n  npx --yes github:RagingWK/softline-saas-template#v2.0.0 install --target . --slug produto-core --name "Softline Produto" --app-url https://produto.softlinesistemas.online\n\nComandos: configure, install e doctor. O instalador nunca sobrescreve sem --force e cria backup antes da sobrescrita.`;
+  return `Softline SaaS Template v2\n\nNovo projeto:\n  npm run softline:configure -- --slug produto-core --name "Softline Produto" --app-url https://produto.softlinesistemas.online\n\nProjeto existente:\n  npx --yes github:RagingWK/softline-saas-template#v2.0.1 install --target . --slug produto-core --name "Softline Produto" --app-url https://produto.softlinesistemas.online\n\nComandos: configure, install e doctor. O instalador nunca sobrescreve sem --force e cria backup antes da sobrescrita.`;
 }
 
 try {
